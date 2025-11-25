@@ -16,6 +16,7 @@ const App=()=> {
 
   return <div className="app">
     <h1>hai</h1>
+    <h1>Welcome</h1>
     <p>Product1</p>
     <button className='button' onClick={onClick}>Add to cart</button>
     <button className='button' onClick={onClickDec}>Remove from Cart</button>
