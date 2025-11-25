@@ -1,0 +1,14 @@
+.app{
+  margin:200px auto;
+}
+.button{
+  background-color: lightblue;
+  border-radius: 10px;
+}
+p{
+  font-size: larger;
+
+}
+h1{
+  color: red;
+}
